@@ -1,0 +1,29 @@
+[project]
+name = "raw-image-browser"
+version = "1.0.0"
+description = "Browse a Windows image folder with a movable filmstrip and full-size preview."
+requires-python = ">=3.12"
+authors = [
+    { name = "zo-N-oz", email = "zonoz@outlook.fr" }
+]
+dependencies = [
+    "flet",
+    "Pillow",
+    "PyYAML",
+    "rawpy"
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli",
+    "flet-desktop",
+    "flet-web"
+]
+
+[tool.flet.metadata]
+title = "Raw Image Browser"
+
+[tool.flet]
+org = "dev.flet"
+company = "zo-N-oz"
+copyright = "Copyright (C) 2026 by zo-N-oz"
